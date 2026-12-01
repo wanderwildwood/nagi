@@ -13,6 +13,7 @@ One buzz for in, two for out, so you can follow with your eyes shut.
 The sound of the water follows the breath; the volume keys set it.
 Tap the seal in the corner for a page about the app.
 Hold the seal a moment to go from gray to color to plain black and white.
+On the Kompakt, where color looks the same as gray, the hold goes between gray and plain.
 The water keeps the real tide of Crescent City, California.
 
 ## Download
