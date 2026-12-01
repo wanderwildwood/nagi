@@ -1,4 +1,4 @@
-# Settle
+# Settle (凪 nagi)
 
 ![Settle: the sea washing up the sand, turning, and drawing back](https://wanderthe.dev/shots/settle/settle.png)
 
