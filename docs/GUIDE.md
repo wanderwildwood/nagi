@@ -26,10 +26,8 @@ Something wrong, or something to say? [Open an issue](https://github.com/wanderw
 
 Settle is something to breathe with, not medical advice or care.
 
-The download is free. If you'd like to pay something, pay what you want straight to [the llamas](https://square.link/u/AGu8oT10).
+If you'd like to pay something, pay what you want straight to [the llamas](https://square.link/u/AGu8oT10).
 
-## License
-
-Settle (its program, pictures and sounds) is shared under [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/). You may share it freely, as it is, with credit, and not for money. You may not change it, or share anything made from it. See [LICENSE](../LICENSE).
+© 2026 wander wildwood.
 
 This repository holds the releases only.

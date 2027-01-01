@@ -26,14 +26,12 @@ Settle is something to breathe with, not medical advice or care.
 
 Download [nagi.apk](https://github.com/wanderwildwood/nagi/releases/latest/download/nagi.apk) and open it on the phone. For updates, use [Obtainium](https://github.com/ImranR98/Obtainium).
 
-It is free. If you'd like to pay something, pay what you want straight to [the llamas](https://square.link/u/AGu8oT10).
+If you'd like to pay something, pay what you want straight to [the llamas](https://square.link/u/AGu8oT10).
 
 ## Privacy
 
 No account, no ads, no tracking and no internet permission.
 
-## License
-
 This repository holds the releases only.
 
-[CC BY-NC-ND 4.0](LICENSE): share it freely, as it is, with credit, and not for money. Questions and ideas: [Discord](https://discord.gg/UMW8yJg7dQ). Or write to email@wanderthe.dev.
+© 2026 wander wildwood. Questions and ideas: [Discord](https://discord.gg/UMW8yJg7dQ). Or write to email@wanderthe.dev.
